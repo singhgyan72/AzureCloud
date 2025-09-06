@@ -1,0 +1,11 @@
+﻿namespace AzureBlob.Services
+{
+    public interface IContainerService
+    {
+        Task<List<string>> GetAllContainerAndBlobs();
+        Task<List<string>> GetAllContainer();
+        Task CreateContainer(string containerName);
+        Task DeleteContainer(string containerName);
+        //Task<List<string>> GetAllBlobs(string containerName);
+    }
+}
